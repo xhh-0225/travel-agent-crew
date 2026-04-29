@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.zip
+travel_plan_*.txt
